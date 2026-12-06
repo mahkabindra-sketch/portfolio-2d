@@ -959,6 +959,29 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--text-muted);
 }
 
+/* SEO services note (sits directly above the footer, same surface) */
+.seo-note {
+  padding-block: 1.75rem 0.25rem;
+  background: var(--bg-elevated);
+}
+
+.seo-note__title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.seo-note p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 68ch;
+}
+
+.seo-note a {
+  color: var(--accent);
+}
+
 /* ==========================================================================
    NATIVE <dialog> PROJECT MODAL
    ========================================================================== */
